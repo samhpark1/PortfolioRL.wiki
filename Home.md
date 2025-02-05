@@ -14,6 +14,7 @@
 
 ## Reward Function
 * Sharpe Ratio Maximization
+* Markowitz modern portfolio theory
 
 ## Training Method
 * Model-Based RL: Dyna-Q, MuZero, or Model-Based DDPG
